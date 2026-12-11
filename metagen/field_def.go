@@ -1131,7 +1131,6 @@ var RestrictionModes = map[string]string{
 	"poll/content_object_id":       "A",
 	"poll/description":             "A",
 	"poll/entitled_group_ids":      "A",
-	"poll/entitled_users_at_stop":  "A",
 	"poll/global_abstain":          "A",
 	"poll/global_no":               "A",
 	"poll/global_option_id":        "A",
@@ -1156,6 +1155,7 @@ var RestrictionModes = map[string]string{
 	"poll/votesvalid":              "B",
 	"poll/live_votes":              "C",
 	"poll/votescast":               "D",
+	"poll/entitled_users_at_stop":  "E",
 
 	// poll_candidate
 	"poll_candidate/id":                     "A",
