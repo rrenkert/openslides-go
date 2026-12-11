@@ -510,6 +510,7 @@ var RestrictionModes = map[string]string{
 	"group/meeting_id":                                   "A",
 	"group/meeting_mediafile_access_group_ids":           "A",
 	"group/meeting_mediafile_inherited_access_group_ids": "A",
+	"group/permissions":                                  "A",
 	"group/poll_ids":                                     "A",
 	"group/read_chat_group_ids":                          "A",
 	"group/read_comment_section_ids":                     "A",
@@ -523,7 +524,6 @@ var RestrictionModes = map[string]string{
 	"group/external_id":                                  "B",
 	"group/meeting_user_ids":                             "B",
 	"group/name":                                         "B",
-	"group/permissions":                                  "B",
 
 	// history_entry
 	"history_entry/entries":           "A",
