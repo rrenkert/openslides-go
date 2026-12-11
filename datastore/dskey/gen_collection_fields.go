@@ -649,8 +649,8 @@ var collectionFields = [...]collectionField{
 	{"organization", "A"},
 	{"organization", "B"},
 	{"organization", "C"},
-	{"organization", "D"},
 	{"organization", "E"},
+	{"organization", "F"},
 	{"organization", "active_meeting_ids"},
 	{"organization", "archived_meeting_ids"},
 	{"organization", "committee_ids"},
@@ -2274,9 +2274,9 @@ func collectionFieldToID(cf string) int {
 		return 645
 	case "organization/C":
 		return 646
-	case "organization/D":
-		return 647
 	case "organization/E":
+		return 647
+	case "organization/F":
 		return 648
 	case "organization/active_meeting_ids":
 		return 649
